@@ -1,86 +1,409 @@
 <!doctype html>
-<html lang="en">
+<html lang="bn">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b1020">
-  <meta name="description" content="Hossain Imam — Web Developer and Software Developer from Bangladesh.">
-  <title>Hossain Imam | Web & Software Developer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <style>
-    :root{--bg:#0b1020;--panel:#111a2e;--text:#eef3ff;--muted:#aab6ce;--line:#25324b;--accent:#71e0c1;--accent2:#8da7ff}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1b3150 0,transparent 34%),var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.65}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
-    header{position:sticky;top:0;z-index:5;background:#0b1020dd;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff12}
-    nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-family:"Space Grotesk";font-weight:700;font-size:20px}.brand span{color:var(--accent)}
-    .links{display:flex;gap:26px;color:var(--muted);font-size:14px}.links a:hover{color:var(--accent)}
-    .hero{padding:105px 0 90px;display:grid;grid-template-columns:1.5fr .8fr;gap:50px;align-items:center}
-    .eyebrow{color:var(--accent);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:12px}
-    h1,h2,h3{font-family:"Space Grotesk";line-height:1.15}h1{font-size:clamp(42px,7vw,72px);margin:18px 0}h1 span{color:var(--accent)}
-    .lead{font-size:18px;color:var(--muted);max-width:610px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
-    .btn{display:inline-flex;padding:12px 19px;border-radius:10px;font-weight:700;border:1px solid var(--line);transition:.2s}.primary{background:var(--accent);color:#07131a;border-color:var(--accent)}.btn:hover{transform:translateY(-2px)}
-    .hero-card{border:1px solid var(--line);background:linear-gradient(145deg,#17243b,#0e1628);padding:28px;border-radius:22px;box-shadow:0 25px 70px #0005}
-    .avatar{width:76px;height:76px;border-radius:22px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#081321;font-family:"Space Grotesk";font-size:27px;font-weight:700}
-    .hero-card h3{margin:18px 0 4px;font-size:22px}.muted{color:var(--muted)}.status{display:inline-flex;align-items:center;gap:8px;color:var(--accent);font-size:13px;margin-top:16px}.dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent)}
-    section{padding:66px 0;border-top:1px solid #ffffff12}.section-kicker{color:var(--accent);font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:700}h2{font-size:36px;margin:8px 0 26px}
-    .about{max-width:760px;color:var(--muted);font-size:17px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-    .tile{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}.tile h3{margin:0 0 8px}.tile p{color:var(--muted);margin:0;font-size:14px}
-    .taglist{display:flex;flex-wrap:wrap;gap:10px}.tag{border:1px solid var(--line);background:#111a2e;color:#dce6fa;padding:8px 13px;border-radius:999px;font-size:13px}
-    .project{display:flex;flex-direction:column;min-height:190px}.project .number{color:var(--accent);font-family:"Space Grotesk";font-size:13px}.project h3{margin:14px 0 8px}.project a{margin-top:auto;padding-top:18px;color:var(--accent);font-weight:700;font-size:14px}
-    .contact-box{display:flex;align-items:center;justify-content:space-between;gap:24px;background:linear-gradient(120deg,#172b42,#121a2c);border:1px solid var(--line);border-radius:20px;padding:30px}.contact-box h2{margin:0 0 8px}.contact-box p{margin:0;color:var(--muted)}
-    footer{padding:28px 0;color:var(--muted);font-size:13px}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-    @media(max-width:760px){.hero{grid-template-columns:1fr;padding:75px 0 60px}.hero-card{max-width:420px}.grid{grid-template-columns:1fr}.links{gap:12px;font-size:12px}.brand{font-size:17px}.contact-box{align-items:flex-start;flex-direction:column}h2{font-size:30px}}
-    @media(max-width:420px){.links a:nth-child(2){display:none}.wrap{width:min(100% - 28px,1080px)}}
-  </style>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Hossain Imam — Video Editing ও Web Development</title>
+<meta name="description" content="Hossain Imam — ভিডিও এডিটিং, ওয়েবসাইট বিল্ডিং এবং ‘এই গল্প তোমাদের’ স্টোরি চ্যানেল।" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Archivo:wght@500;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0e13; --bg2:#12151d; --panel:#171b25; --panel2:#1d222f;
+    --ink:#f4f1ea; --muted:#a7adbb; --line:#262c3a;
+    --amber:#ffb224; --red:#ff4d3d; --teal:#2dd4bf; --violet:#8b7cf6;
+    --hero-ink:#f4f1ea;
+    --radius:18px;
+  }
+  @media (prefers-color-scheme: light){
+    :root{
+      --bg:#f2f0eb; --bg2:#e9e6de; --panel:#ffffff; --panel2:#f7f5f0;
+      --ink:#171a21; --muted:#5b6270; --line:#ddd8cc;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Hind Siliguri", system-ui, sans-serif;
+    font-size:17px; line-height:1.65;
+    padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
+  }
+  .latin{font-family:"Archivo","Hind Siliguri",sans-serif}
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+  /* ---------- nav ---------- */
+  nav{
+    position:sticky; top:0; z-index:50;
+    background:color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter:blur(12px); border-bottom:1px solid var(--line);
+  }
+  .nav-in{display:flex;align-items:center;gap:14px;min-height:60px}
+  .brand{font-weight:700;font-size:1.05rem;text-decoration:none;display:flex;align-items:center;gap:10px;padding:8px 0}
+  .brand .dot{width:11px;height:11px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px color-mix(in srgb,var(--red) 22%,transparent);flex:none}
+  .nav-links{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+  .nav-links a{text-decoration:none;color:var(--muted);font-weight:600;padding:10px 12px;border-radius:10px;min-height:40px;display:inline-flex;align-items:center}
+  .nav-links a:hover{color:var(--ink);background:var(--panel)}
+  @media(max-width:640px){
+    .nav-in{flex-wrap:wrap;padding:4px 0 8px;row-gap:0}
+    .brand{white-space:nowrap}
+    .brand span{display:none}
+    .nav-links{margin-left:0}
+    .nav-links a{padding:8px 10px 8px 0;font-size:.95rem}
+  }
+
+  /* ---------- hero ---------- */
+  .hero{background:#0c0e13;color:var(--hero-ink);overflow:hidden;position:relative}
+  .hero::before{
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(640px 320px at 85% -10%, rgba(255,178,36,.16), transparent 60%),
+      radial-gradient(560px 300px at -10% 110%, rgba(255,77,61,.13), transparent 60%);
+    pointer-events:none;
+  }
+  .hero-in{position:relative;padding:56px 20px 64px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:44px;align-items:center}
+  .hero-in>*{min-width:0}
+  @media(max-width:900px){.hero-in{grid-template-columns:minmax(0,1fr);padding:40px 20px 48px}}
+  .kicker{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--amber);border:1px solid rgba(255,178,36,.45);border-radius:999px;padding:5px 14px;font-size:.92rem}
+  .kicker i{width:8px;height:8px;border-radius:50%;background:var(--red);display:inline-block;animation:blink 1.4s infinite}
+  @keyframes blink{50%{opacity:.25}}
+  h1{font-size:clamp(2.5rem,6.5vw,4.3rem);line-height:1.12;margin:18px 0 6px;font-weight:700}
+  h1 .hl{color:var(--amber)}
+  h1 .en{display:block;font-family:"Archivo",sans-serif;font-weight:900;letter-spacing:.01em;text-transform:uppercase;font-size:.52em;color:#cfd4df;margin-top:10px}
+  .hero p.lead{color:#c3c9d6;font-size:1.12rem;max-width:34em;margin:14px 0 26px}
+  .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:700;border-radius:13px;padding:13px 22px;min-height:50px;border:1px solid transparent;cursor:pointer;font:inherit}
+  .btn-primary{background:var(--amber);color:#1a1200}
+  .btn-primary:hover{background:#ffc14d}
+  .btn-ghost{background:transparent;color:var(--hero-ink);border-color:#3a4152}
+  .btn-ghost:hover{border-color:#5a6378}
+  .hero-meta{display:flex;gap:26px;flex-wrap:wrap;margin-top:34px;color:#9aa2b3;font-size:.95rem}
+  .hero-meta b{color:#fff;font-family:"Archivo",sans-serif;font-size:1.25rem;display:block;line-height:1.2}
+
+  /* ---------- editing timeline ---------- */
+  .editor{background:#141824;border:1px solid #2a3042;border-radius:20px;padding:18px;box-shadow:0 30px 60px rgba(0,0,0,.45);min-width:0;overflow:hidden}
+  .editor-head{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+  .play-btn{width:46px;height:46px;border-radius:50%;border:none;background:var(--red);color:#fff;font-size:1.05rem;cursor:pointer;flex:none;display:grid;place-items:center}
+  .play-btn:hover{background:#ff6353}
+  .tc{font-family:"Archivo",monospace;font-weight:700;font-size:1.15rem;letter-spacing:.06em;color:#fff}
+  .editor-head small{color:#8b93a5;margin-left:auto;text-align:right;line-height:1.35}
+  .preview{
+    border-radius:13px;min-height:148px;display:flex;flex-direction:column;justify-content:flex-end;padding:16px;
+    background:linear-gradient(160deg,#2b2140 0%,#4a2438 45%,#8a3b2e 78%,#d97b36 100%);
+    position:relative;overflow:hidden;margin-bottom:14px;
+  }
+  .preview::after{content:"";position:absolute;width:120px;height:120px;border-radius:50%;background:rgba(255,214,140,.85);top:22px;right:34px;filter:blur(2px)}
+  .preview .scene{position:relative;z-index:1;font-weight:700;font-size:1.25rem;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.5)}
+  .preview .sub{position:relative;z-index:1;color:#ffe3c2;font-size:.95rem}
+  .ruler{display:flex;justify-content:space-between;color:#6d7589;font-size:.72rem;font-family:"Archivo",sans-serif;margin:0 2px 6px 52px}
+  .tracks{position:relative}
+  .track{display:flex;align-items:center;gap:8px;margin-bottom:7px}
+  .track .lbl{width:44px;flex:none;font-family:"Archivo",sans-serif;font-size:.72rem;font-weight:700;color:#8b93a5;text-align:right}
+  .lane{flex:1;display:flex;gap:4px;min-width:0}
+  .clip{height:34px;border-radius:7px;padding:6px 9px;font-size:.8rem;font-weight:600;color:#10131a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:flex;align-items:center;min-width:0}
+  .clip.a{background:var(--amber)} .clip.b{background:var(--teal)} .clip.c{background:var(--violet);color:#fff}
+  .clip.d{background:#39415a;color:#c9cfdd;height:26px;font-size:.74rem}
+  .playhead{position:absolute;top:-4px;bottom:-2px;left:52px;width:2px;background:var(--red);z-index:3;pointer-events:none}
+  .playhead::before{content:"";position:absolute;top:-1px;left:-6px;border:7px solid transparent;border-top:9px solid var(--red)}
+  .editor.playing .playhead{animation:scrub 9s linear infinite}
+  @keyframes scrub{from{left:52px}to{left:calc(100% - 4px)}}
+  @media (prefers-reduced-motion: reduce){
+    .editor.playing .playhead,.kicker i{animation:none}
+    html{scroll-behavior:auto}
+  }
+
+  /* ---------- sections ---------- */
+  section{padding:64px 0}
+  section.alt{background:var(--bg2)}
+  h2{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.25;margin:0 0 10px;font-weight:700}
+  .section-lead{color:var(--muted);max-width:42em;margin:0 0 34px;font-size:1.05rem}
+  .tag{display:inline-block;font-weight:700;color:var(--red);font-size:.95rem;margin-bottom:8px}
+
+  .services{display:grid;grid-template-columns:1.35fr 1fr;gap:18px}
+  @media(max-width:820px){.services{grid-template-columns:1fr}}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+  .card.featured{border:2px solid var(--amber);position:relative}
+  .badge{position:absolute;top:-14px;left:22px;background:var(--amber);color:#1a1200;font-weight:700;font-size:.85rem;padding:3px 14px;border-radius:999px}
+  .card h3{margin:4px 0 8px;font-size:1.45rem}
+  .card p{color:var(--muted);margin:0 0 16px}
+  .checklist{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+  .checklist li{padding-left:30px;position:relative}
+  .checklist li::before{content:"✓";position:absolute;left:0;top:0;width:21px;height:21px;border-radius:50%;background:color-mix(in srgb,var(--teal) 22%,transparent);color:var(--teal);font-size:.8rem;font-weight:800;display:grid;place-items:center}
+  .side-stack{display:grid;gap:18px}
+
+  /* pricing */
+  .toggle{display:inline-flex;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:4px;margin-bottom:26px}
+  .toggle button{border:none;background:transparent;color:var(--muted);font:inherit;font-weight:700;padding:10px 22px;border-radius:999px;cursor:pointer;min-height:44px}
+  .toggle button[aria-pressed="true"]{background:var(--amber);color:#1a1200}
+  .prices{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media(max-width:820px){.prices{grid-template-columns:1fr}}
+  .price-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:28px;text-align:center}
+  .price-card.pop{border:2px solid var(--amber)}
+  .price-card .tier{font-family:"Archivo",sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:.85rem;color:var(--muted)}
+  .price-card .amount{font-family:"Archivo",sans-serif;font-weight:900;font-size:2.6rem;margin:8px 0 2px}
+  .price-card .amount small{font-size:1.1rem;color:var(--muted)}
+  .price-card p{color:var(--muted);margin:6px 0 0}
+  .price-note{color:var(--muted);margin-top:20px;font-size:.96rem}
+
+  /* channel */
+  .channel-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:start}
+  @media(max-width:820px){.channel-grid{grid-template-columns:1fr}}
+  .quote{font-size:1.35rem;font-weight:600;line-height:1.5;border-left:4px solid var(--amber);padding-left:18px;margin:20px 0}
+  .video-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+  .video-list li{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:13px 16px;display:flex;gap:12px;align-items:center}
+  .video-list .no{font-family:"Archivo",sans-serif;font-weight:800;color:var(--amber);flex:none;width:30px}
+  .video-list small{display:block;color:var(--muted);line-height:1.4}
+  .video-list a{text-decoration:none;font-weight:600}
+  .video-list a:hover{color:var(--amber)}
+
+  /* process */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  @media(max-width:820px){.steps{grid-template-columns:1fr 1fr}}
+  @media(max-width:480px){.steps{grid-template-columns:1fr}}
+  .step{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .step .n{font-family:"Archivo",sans-serif;font-weight:900;font-size:1.9rem;color:var(--red)}
+  .step h3{margin:6px 0 6px;font-size:1.15rem}
+  .step p{color:var(--muted);margin:0;font-size:.97rem}
+
+  footer{background:#0c0e13;color:#c3c9d6;padding:52px 0 40px}
+  footer h2{color:#fff}
+  footer .btn-ghost{color:#fff}
+  .foot-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:36px;padding-top:22px;border-top:1px solid #262c3a;font-size:.93rem;color:#8b93a5}
+</style>
 </head>
 <body>
-<header><div class="wrap"><nav>
-  <a class="brand" href="#home">Hossain<span>.</span></a>
-  <div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
-</nav></div></header>
-<main>
-  <div class="wrap hero" id="home">
-    <div>
-      <div class="eyebrow">Web Developer · Software Developer</div>
-      <h1>Hi, I'm Hossain <span>Imam.</span></h1>
-      <p class="lead">I enjoy turning ideas into useful, accessible, and engaging digital experiences. I'm continuously learning, building, and improving my craft.</p>
-      <div class="actions"><a class="btn primary" href="#projects">Explore my work ↗</a><a class="btn" href="#contact">Get in touch</a></div>
+
+<nav>
+  <div class="wrap nav-in">
+    <a class="brand" href="#top"><span class="dot"></span>Hossain Imam <span style="color:var(--muted);font-weight:500">— Video Editor</span></a>
+    <div class="nav-links">
+      <a href="#services">সার্ভিস</a>
+      <a href="#pricing">প্যাকেজ</a>
+      <a href="#channel">চ্যানেল</a>
+      <a href="#contact">যোগাযোগ</a>
     </div>
-    <aside class="hero-card">
-      <div class="avatar">HI</div>
-      <h3>Hossain Imam</h3>
-      <div class="muted">Developer · Bangladesh 🇧🇩</div>
-      <div class="status"><span class="dot"></span> Open to learning & collaboration</div>
-    </aside>
   </div>
+</nav>
 
-  <section id="about"><div class="wrap">
-    <div class="section-kicker">A little about me</div><h2>Building with curiosity.</h2>
-    <p class="about">I'm an aspiring web and software developer based in Bangladesh. I like exploring how technology works and creating projects that solve real problems. This portfolio is where I'll share what I'm learning and building.</p>
-  </div></section>
-
-  <section id="skills"><div class="wrap">
-    <div class="section-kicker">What I work with</div><h2>Skills & interests</h2>
-    <p class="muted">Update this list as you learn and gain experience.</p>
-    <div class="taglist"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Responsive Design</span><span class="tag">Web Development</span><span class="tag">Software Development</span><span class="tag">Problem Solving</span><span class="tag">Git & GitHub</span></div>
-  </div></section>
-
-  <section id="projects"><div class="wrap">
-    <div class="section-kicker">Selected work</div><h2>Projects</h2>
-    <div class="grid">
-      <article class="tile project"><div class="number">PROJECT 01</div><h3>My Portfolio</h3><p>A personal website to introduce myself and showcase my work.</p><a href="https://github.com/personalhossains-cloud" target="_blank" rel="noreferrer">View my GitHub ↗</a></article>
-      <article class="tile project"><div class="number">PROJECT 02</div><h3>Coming soon</h3><p>I'll add a description and link here when my next project is ready.</p><a href="https://github.com/personalhossains-cloud" target="_blank" rel="noreferrer">Browse repositories ↗</a></article>
-      <article class="tile project"><div class="number">PROJECT 03</div><h3>Coming soon</h3><p>New ideas and experiments will appear here as I build them.</p><a href="https://github.com/personalhossains-cloud" target="_blank" rel="noreferrer">Browse repositories ↗</a></article>
+<header class="hero" id="top">
+  <div class="wrap hero-in">
+    <div>
+      <span class="kicker"><i></i> এখন ভিডিও এডিটিং অর্ডার নেওয়া হচ্ছে</span>
+      <h1>গল্পটা তোমার,<br><span class="hl">এডিটটা আমার।</span>
+        <span class="en">Video Editing by Hossain Imam</span>
+      </h1>
+      <p class="lead">আমি হোসেন ইমাম — ভিডিও এডিটর ও ওয়েব ডেভেলপার। আবেগ, ছন্দ আর ঠিকঠাক কাট দিয়ে সাধারণ ফুটেজকে এমন ভিডিও বানাই, যেটা দর্শক শেষ পর্যন্ত দেখে। নিজের স্টোরি চ্যানেল <b>“এই গল্প তোমাদের”</b>-এ নিয়মিত ভিডিও বানিয়ে সেই অভিজ্ঞতাই এখন ক্লায়েন্টের কাজে দিচ্ছি।</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#pricing">এডিটিং প্যাকেজ দেখো</a>
+        <a class="btn btn-ghost" href="https://www.youtube.com/@MsHossainEnterprise-glp" target="_blank" rel="noopener">▶ আমার কাজ দেখো</a>
+      </div>
+      <div class="hero-meta">
+        <div><b>10+</b>স্টোরি ভিডিও প্রকাশিত</div>
+        <div><b>3 / সপ্তাহ</b>চ্যানেলে নিয়মিত ভিডিও</div>
+        <div><b>Shorts + Reels</b>প্রতিটি ভিডিওর সাথে</div>
+      </div>
     </div>
-  </div></section>
 
-  <section id="contact"><div class="wrap">
-    <div class="contact-box"><div><div class="section-kicker">Say hello</div><h2>Let's build something.</h2><p>Have an idea, a question, or want to collaborate? Find me on GitHub.</p></div><a class="btn primary" href="https://github.com/personalhossains-cloud" target="_blank" rel="noreferrer">Visit GitHub ↗</a></div>
-  </div></section>
-</main>
-<footer><div class="wrap footer-inner"><span>© <span id="year"></span> Hossain Imam. Built with curiosity.</span><a href="#home">Back to top ↑</a></div></footer>
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+    <div class="editor" id="editor" aria-label="ভিডিও এডিটিং টাইমলাইনের নমুনা">
+      <div class="editor-head">
+        <button class="play-btn" id="playBtn" aria-label="টাইমলাইন চালাও বা থামাও">▶</button>
+        <div class="tc" id="timecode">00:00:00:00</div>
+        <small>এই গল্প তোমাদের<br>নতুন এপিসোড — এডিট চলছে</small>
+      </div>
+      <div class="preview">
+        <div class="scene">“জানবুড়ি কাঁপছিল কেন?”</div>
+        <div class="sub">সর্বশেষ প্রকাশিত গল্প — YouTube ও Facebook-এ</div>
+      </div>
+      <div class="ruler"><span>0:00</span><span>1:00</span><span>2:00</span><span>3:00</span><span>4:00</span><span>5:00</span></div>
+      <div class="tracks">
+        <div class="playhead"></div>
+        <div class="track"><span class="lbl">V2</span><div class="lane">
+          <div class="clip c" style="flex:1.1">টাইটেল ও নাম-ট্যাগ</div>
+          <div class="clip c" style="flex:1.6">ডায়ালগ বক্স</div>
+          <div class="clip c" style="flex:1">সাউন্ড-ইফেক্ট টেক্সট</div>
+        </div></div>
+        <div class="track"><span class="lbl">V1</span><div class="lane">
+          <div class="clip a" style="flex:1.4">ওপেনিং সিন</div>
+          <div class="clip b" style="flex:2">মূল গল্প</div>
+          <div class="clip a" style="flex:1.2">টুইস্ট</div>
+          <div class="clip b" style="flex:1">শেষ দৃশ্য</div>
+        </div></div>
+        <div class="track"><span class="lbl">A1</span><div class="lane">
+          <div class="clip d" style="flex:2.2">ভয়েসওভার — পরিষ্কার বাংলা উচ্চারণ</div>
+          <div class="clip d" style="flex:1.4">আবেগের ডেলিভারি</div>
+        </div></div>
+        <div class="track"><span class="lbl">A2</span><div class="lane">
+          <div class="clip d" style="flex:1.6">ব্যাকগ্রাউন্ড মিউজিক</div>
+          <div class="clip d" style="flex:1">SFX</div>
+          <div class="clip d" style="flex:1.3">আউট্রো</div>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="services">
+  <div class="wrap">
+    <span class="tag">আমি যা করি</span>
+    <h2>সার্ভিস</h2>
+    <p class="section-lead">আপাতত মূল ফোকাস ভিডিও এডিটিংয়ে — পাশাপাশি ওয়েবসাইট বিল্ডিংও চলছে। দুটো সার্ভিসই Fiverr-এ লাইভ আছে।</p>
+    <div class="services">
+      <article class="card featured">
+        <span class="badge">★ প্রধান সার্ভিস</span>
+        <h3>🎬 ভিডিও এডিটিং</h3>
+        <p>গল্পের ভিডিও, YouTube কনটেন্ট, Shorts ও Reels — দর্শক ধরে রাখার মতো করে সাজানো এডিট।</p>
+        <ul class="checklist">
+          <li>স্টোরি ও কার্টুন ভিডিও এডিটিং, সিন অনুযায়ী আবেগের ছন্দ</li>
+          <li>YouTube Shorts ও Facebook Reels কাট</li>
+          <li>টাইটেল, নাম-ট্যাগ ও ডায়ালগ বক্সসহ অন-স্ক্রিন টেক্সট</li>
+          <li>ভয়েস, মিউজিক ও সাউন্ড ইফেক্টের ব্যালান্স</li>
+          <li>থাম্বনেইলসহ প্রকাশের জন্য তৈরি প্যাকেজ</li>
+        </ul>
+      </article>
+      <div class="side-stack">
+        <article class="card">
+          <h3>💻 ওয়েবসাইট বিল্ডিং</h3>
+          <p>ব্যবসা ও ব্যক্তিগত প্রোফাইলের জন্য পরিষ্কার, মোবাইল-বান্ধব ওয়েবসাইট — এই পেজটাই তার নমুনা।</p>
+        </article>
+        <article class="card">
+          <h3>📺 স্টোরি চ্যানেল কনটেন্ট</h3>
+          <p>নিজের চ্যানেল “এই গল্প তোমাদের”-এ সপ্তাহে ৩টি বাংলা আবেগী গল্পের ভিডিও — পরিবার, মূল্যবোধ আর ছোট কথার বড় অনুপ্রেরণা নিয়ে।</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="pricing">
+  <div class="wrap">
+    <span class="tag">Fiverr-এ লাইভ</span>
+    <h2>প্যাকেজ ও দাম</h2>
+    <p class="section-lead">দুটো গিগই Fiverr-এ চালু আছে। কোন সার্ভিসের দাম দেখবে, বেছে নাও —</p>
+    <div class="toggle" role="group" aria-label="সার্ভিস বেছে নাও">
+      <button id="tabVideo" aria-pressed="true">🎬 ভিডিও এডিটিং</button>
+      <button id="tabWeb" aria-pressed="false">💻 ওয়েবসাইট</button>
+    </div>
+    <div class="prices" id="priceGrid"></div>
+    <p class="price-note">কাজের ধরন অনুযায়ী প্যাকেজ বাছাই হয়। অর্ডারের আগে <a href="https://www.fiverr.com/imamhossainh" target="_blank" rel="noopener" style="font-weight:700">Fiverr</a> বা <a href="https://www.upwork.com/freelancers/~012dc853ea6759861b" target="_blank" rel="noopener" style="font-weight:700">Upwork</a>-এ মেসেজে তোমার ভিডিও বা ওয়েবসাইটের কথা জানালে কোন প্যাকেজটা ঠিক হবে, বলে দেব। Freelancer.com প্রোফাইল শীঘ্রই আসছে।</p>
+  </div>
+</section>
+
+<section id="channel">
+  <div class="wrap channel-grid">
+    <div>
+      <span class="tag">আমার চ্যানেল</span>
+      <h2>এই গল্প তোমাদের</h2>
+      <p class="quote">“মনের ভেতর লুকিয়ে থাকা তোমাদেরই গল্প”</p>
+      <p style="color:var(--muted)">যে গল্পগুলো আমরা বেঁচেছি কিন্তু কখনো বলা হয়নি — পরিবার ও সমাজের মূল্যবোধ, বড়দের প্রতি শ্রদ্ধা, ছোটদের প্রতি স্নেহ, শৈশব আর ভাইবোনের গল্প নিয়ে বাংলা কার্টুন স্টোরি ভিডিও। প্রতিটি গল্পে থাকে দর্শক ধরে রাখার মতো একটা টুইস্ট।</p>
+      <div class="cta-row" style="margin-top:22px">
+        <a class="btn btn-primary" href="https://www.youtube.com/@MsHossainEnterprise-glp" target="_blank" rel="noopener">YouTube চ্যানেলে যাও</a>
+        <a class="btn btn-ghost" style="color:var(--ink);border-color:var(--line)" href="https://youtu.be/IHZTb4Tob1c" target="_blank" rel="noopener">সর্বশেষ ভিডিও</a>
+      </div>
+    </div>
+    <ul class="video-list">
+      <li><span class="no">01</span><div><a href="https://youtu.be/IHZTb4Tob1c" target="_blank" rel="noopener">জানবুড়ি কাঁপছিল কেন?</a><small>সর্বশেষ প্রকাশিত — Shorts ও Reelsসহ</small></div></li>
+      <li><span class="no">02</span><div><b>কেবলা ভাই!</b><small>সবুর ও আজান — দুই কাজিনের খুনসুটির গল্প</small></div></li>
+      <li><span class="no">03</span><div><b>শিফার জন্মদিন</b><small>পিঠা, কেক আর পুরো পরিবারের আনন্দ</small></div></li>
+      <li><span class="no">04</span><div><b>রিকশাওয়ালা চাচার একটা কথা</b><small>ছোট একটা কথায় বড় অনুপ্রেরণা</small></div></li>
+      <li><span class="no">05</span><div><b>দাদুর শেষ উপদেশ</b><small>তিন পর্বের সিরিজ</small></div></li>
+      <li><span class="no">06</span><div><b>বাবার টিনের বাক্স · যে কাজের কোনো ছুটি নেই · আপুর পুরনো বই</b><small>চ্যানেলের প্রথম তিনটি গল্প</small></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <span class="tag">কাজের ধরন</span>
+    <h2>যেভাবে কাজ করি</h2>
+    <p class="section-lead">প্রতিটি প্রজেক্টে একই চার ধাপ — যাতে শেষে তুমি ঠিক যেটা চেয়েছিলে, সেটাই পাও।</p>
+    <div class="steps">
+      <div class="step"><div class="n">01</div><h3>Study — বোঝা</h3><p>আগে তোমার চাহিদা আর রেফারেন্সটা ভালো করে বুঝি।</p></div>
+      <div class="step"><div class="n">02</div><h3>Build — বানানো</h3><p>নিজের মতো করে প্রথম সংস্করণটা তৈরি করি।</p></div>
+      <div class="step"><div class="n">03</div><h3>Check — মেলানো</h3><p>চাহিদার সাথে মিলিয়ে দেখি, ফাঁক থাকলে ঠিক করি।</p></div>
+      <div class="step"><div class="n">04</div><h3>Ready — অনুমোদন</h3><p>চূড়ান্ত করার আগে তোমাকে দেখিয়ে অনুমোদন নিই।</p></div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <span class="tag">যোগাযোগ</span>
+    <h2>তোমার পরের ভিডিওটা<br>একসাথে বানাই?</h2>
+    <p style="max-width:36em">ভিডিও এডিটিং বা ওয়েবসাইট — যেকোনোটা নিয়ে কথা বলতে চাইলে Fiverr-এ মেসেজ করো, অথবা চ্যানেলে এসে কাজ দেখে যাও।</p>
+    <div class="cta-row" style="margin-top:24px">
+      <a class="btn btn-primary" href="https://www.fiverr.com/imamhossainh" target="_blank" rel="noopener">Fiverr-এ অর্ডার করো</a>
+      <a class="btn btn-ghost" href="https://www.upwork.com/freelancers/~012dc853ea6759861b" target="_blank" rel="noopener">Upwork প্রোফাইল</a>
+      <span class="btn btn-ghost" aria-disabled="true" style="opacity:.55;cursor:default">Freelancer.com — শীঘ্রই আসছে</span>
+      <a class="btn btn-ghost" href="https://www.youtube.com/@MsHossainEnterprise-glp" target="_blank" rel="noopener">▶ YouTube — এই গল্প তোমাদের</a>
+    </div>
+    <div class="foot-row">
+      <span>© Hossain Imam — Video Editor ও Web Developer</span>
+      <span>GitHub: <span class="latin">personalhossains-cloud</span> · <a href="https://www.fiverr.com/imamhossainh" target="_blank" rel="noopener">Fiverr</a> · <a href="https://www.upwork.com/freelancers/~012dc853ea6759861b" target="_blank" rel="noopener">Upwork</a> · Freelancer.com শীঘ্রই</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // ---- pricing toggle ----
+  var DATA = {
+    video: [
+      {tier:"Basic",    price:20,  note:"ছোট ভিডিও বা Shorts / Reels এডিটের জন্য", pop:false},
+      {tier:"Standard", price:80,  note:"পূর্ণাঙ্গ YouTube ভিডিও এডিটের জন্য", pop:true},
+      {tier:"Premium",  price:180, note:"বড় প্রজেক্ট ও সম্পূর্ণ প্যাকেজের জন্য", pop:false}
+    ],
+    web: [
+      {tier:"Basic",    price:80,  note:"ছোট ওয়েবসাইট বা ল্যান্ডিং পেজের জন্য", pop:false},
+      {tier:"Standard", price:120, note:"ব্যবসায়িক ওয়েবসাইটের জন্য", pop:true},
+      {tier:"Premium",  price:250, note:"বড় ও কাস্টম ওয়েবসাইটের জন্য", pop:false}
+    ]
+  };
+  var grid = document.getElementById('priceGrid');
+  var tabV = document.getElementById('tabVideo');
+  var tabW = document.getElementById('tabWeb');
+  function render(key){
+    grid.innerHTML = DATA[key].map(function(p){
+      return '<div class="price-card' + (p.pop ? ' pop' : '') + '">' +
+        '<div class="tier">' + p.tier + (p.pop ? ' · জনপ্রিয়' : '') + '</div>' +
+        '<div class="amount"><small>$</small>' + p.price + '</div>' +
+        '<p>' + p.note + '</p></div>';
+    }).join('');
+    tabV.setAttribute('aria-pressed', key === 'video' ? 'true' : 'false');
+    tabW.setAttribute('aria-pressed', key === 'web' ? 'true' : 'false');
+  }
+  tabV.addEventListener('click', function(){ render('video'); });
+  tabW.addEventListener('click', function(){ render('web'); });
+  render('video');
+
+  // ---- timeline play / timecode ----
+  var editor = document.getElementById('editor');
+  var btn = document.getElementById('playBtn');
+  var tc = document.getElementById('timecode');
+  var playing = false, startAt = 0, elapsed = 0, raf = null;
+  var DURATION = 9; // seconds, matches the playhead animation
+  function fmt(s){
+    s = s % (DURATION + 0.001);
+    var m = Math.floor(s / 60), sec = Math.floor(s % 60), fr = Math.floor((s % 1) * 24);
+    function pad(n){ return (n < 10 ? '0' : '') + n; }
+    return '00:' + pad(m) + ':' + pad(sec) + ':' + pad(fr);
+  }
+  function tick(now){
+    if(!playing) return;
+    tc.textContent = fmt(elapsed + (now - startAt) / 1000);
+    raf = requestAnimationFrame(tick);
+  }
+  btn.addEventListener('click', function(){
+    playing = !playing;
+    editor.classList.toggle('playing', playing);
+    btn.textContent = playing ? '❚❚' : '▶';
+    if(playing){ startAt = performance.now(); raf = requestAnimationFrame(tick); }
+    else { elapsed += (performance.now() - startAt) / 1000; cancelAnimationFrame(raf); }
+  });
+})();
+</script>
 </body>
 </html>
